@@ -1,1 +1,3 @@
-# Tarika-Sukdeoa.github.io
+#Tarika Sukdeoa's Portfolio
+
+Hi, I am Tarika Sukdeoa. I graduated with summa cum laude from UKZN with BSc in Computer science and information technology. I am currently a BSc Honours student studying computer science. My honours project title is Representation learning for anomaly detection in insurance-based fraud. It is a comparative study focusing on the potential application of variational and traditional autoencoders combined with classical models as apposed to classical models trained on engineered features. I enjoy teamwork and believe that communication is a crucial skill when it comes to that. I thrive in a challenging environment and constantly want to learn and improve my skills.
